@@ -1,0 +1,92 @@
+* {
+  font-family: sans-serif;
+  margin: 0;
+}
+
+html {
+  background-color: #3d3c3c;
+}
+
+body {
+  width: 25%;
+  /* height: 80%; */
+  margin: auto;
+  background-color: black;
+  color: white;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+
+header {
+  height: 200px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+#profile-img {
+  background: url("https://ce.polmed.ac.id/wp-content/uploads/sites/19/2020/12/author-3.jpg");
+  background-position: top;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+#personal-details,
+#designation {
+  text-align: center;
+  margin: 10px;
+}
+#personal-details h1 {
+  margin-bottom: 0;
+}
+#personal-details strong {
+  font-size: small;
+}
+#designation p {
+  color: yellow;
+}
+.social-media {
+  width: 80px;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  color: white;
+  font-size: 14px;
+  margin: 10px;
+}
+.bg-grey {
+  background-color: #5f5d5d;
+  margin-right: 10px;
+}
+.bg-blue {
+  background-color: #0073b1;
+  margin-left: 10px;
+}
+#about,
+#interests {
+  padding: 10px;
+}
+#about h3,
+#interests h3 {
+  color: white;
+  margin-bottom: 10px;
+}
+#about p,
+#interests p {
+  color: #bbb;
+}
+footer {
+  border-top: 1px solid white;
+  margin: 0px 10px;
+  text-align: center;
+  padding: 10px;
+}
+footer button {
+  background: yellow;
+  padding: 10px;
+  border-radius: 10px;
+}
+footer button a {
+  color: #757171;
+  text-decoration: none;
+  font-weight: bold;
+  font-family: cursive;
+  font-size: 16px;
+}
